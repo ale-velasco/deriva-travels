@@ -1,0 +1,152 @@
+<!DOCTYPE HTML>
+<html lang="es">
+  <head>
+    <!-- Configuración básica del documento -->
+    <meta charset="utf-8" />
+    <!-- Permite que la página se adapte a celulares -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deriva Travels</title>
+
+    <!-- Archivo de estilos CSS -->
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+
+    <!-- Librería jQuery para usar funciones de JavaScript más fáciles -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+
+    <!-- Estilos del slider de imágenes -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
+
+    <!-- Script del slider bxSlider -->
+    <script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+
+    <!-- Importación de fuentes desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Archivo JavaScript propio del proyecto -->
+    <script type="text/javascript" src="main.js"></script>
+  </head>
+
+  <body>
+
+    <!-- Contenedor principal de la página -->
+    <section id="global">
+
+      <header>
+
+        <!-- Barra donde aparece la fecha y hora con JavaScript -->
+        <div class="f" id="datetime-bar"></div>
+
+        <!-- Logo y nombre de la agencia -->
+        <div id="logo">
+          <div class="logo-icon">✦</div>
+          <h1>Deriva Travels</h1>
+          <p class="tagline">Agencia de Viajes &amp; Experiencias Únicas</p>
+        </div>
+
+        <!-- Limpia los flotados del diseño -->
+        <div class="clearfix"></div>
+
+        <!-- Menú de navegación -->
+        <nav id="menu">
+          <ul>
+            <li><a href="semana8.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- Slider de imágenes de destinos turísticos -->
+      <div id="slider">
+        <div class="galeria">
+          <div><img src="img/1000px_NCL_SANTORINI_BLUE_DOMES_STAIRS_1305.jpg" title="Santorini, Grecia"></div>
+          <div><img src="img/templos-de-kioto_7677807a_240627130332_1280x853.jpg" title="Kioto, Japón"></div>
+          <div><img src="img/2XDN7M2ZINCNXMRK3VLBKXDK44.jpg" title="Patagonia, Argentina"></div>
+          <div><img src="img/5713d128023a5500a26dac5659e371af114b2060-2048x1536.jpg" title="Marrakech, Marruecos"></div>
+        </div>
+      </div>
+
+    </section>
+
+    <br>
+
+    <!-- Sección de destinos destacados -->
+    <section class="destinos">
+      <h2 class="seccion-titulo">Destinos Destacados</h2>
+
+      <div class="destinos-grid">
+
+        <!-- Tarjeta de destino -->
+        <div class="destino-card">
+          <div class="destino-emoji">🌊</div>
+          <h3>Europa</h3>
+          <p>Italia, Francia, Grecia y los destinos más icónicos del viejo continente.</p>
+        </div>
+
+        <div class="destino-card">
+          <div class="destino-emoji">🌸</div>
+          <h3>Asia</h3>
+          <p>Japón, Tailandia, Indonesia — culturas milenarias y paisajes únicos.</p>
+        </div>
+
+        <div class="destino-card">
+          <div class="destino-emoji">🏔️</div>
+          <h3>América</h3>
+          <p>Patagonia, Machu Picchu, Caribe — la diversidad de un continente entero.</p>
+        </div>
+
+        <div class="destino-card">
+          <div class="destino-emoji">🐘</div>
+          <h3>África</h3>
+          <p>Safaris en Kenya, Marruecos imperial y las playas de Zanzíbar.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Información de la oficina -->
+    <section class="ubicacion">
+      <h3 class="titulo">Nuestra Oficina</h3>
+
+      <!-- Dirección -->
+      <div class="direccion">
+        <h4>Dirección</h4>
+        <p class="calle">
+          Universidad Anáhuac Querétaro<br />
+          Circuito Universidades I 2, Fracc. Universidades
+        </p>
+        <p class="telefono">(442) 198-3456</p>
+        <p class="correo">derivatravels@agencia.mx</p>
+      </div>
+
+      <!-- Horarios de atención -->
+      <div class="horarios">
+        <h4>Horarios de Atención</h4>
+        <p class="entre-semana">Lunes a Viernes<br /><strong>9:00am – 7:00pm</strong></p>
+        <p class="fin-semana">Sábados<br /><strong>10:00am – 2:00pm</strong></p>
+      </div>
+    </section>
+
+    <!-- Mapa de Google Maps mostrando la Universidad Anáhuac Querétaro -->
+    <section class="mapa">
+      <br>
+      <iframe
+        src="https://www.google.com/maps?q=Universidad+Anahuac+Queretaro&output=embed"
+        width="800"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+      <p>Copyright &copy; 2025 Deriva Travels — Todos los derechos reservados</p>
+
+      <!-- Enlace para subir al inicio de la página -->
+      <a href="#" class="subir">&#8679; Ir arriba</a>
+    </footer>
+
+  </body>
+</html>
